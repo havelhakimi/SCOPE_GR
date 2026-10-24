@@ -1,0 +1,28 @@
+2026-07-31 21:33:14  INFO     Log file: artifacts_slpq/beauty/tokenize.log
+2026-07-31 21:33:14  INFO     ============================================================
+2026-07-31 21:33:14  INFO     ASTRA-GR SLPQ/OPQ Tokenization
+2026-07-31 21:33:14  INFO     ============================================================
+2026-07-31 21:33:14  INFO     Category     : Beauty
+2026-07-31 21:33:14  INFO     Output dir   : artifacts_slpq/beauty
+2026-07-31 21:33:14  INFO     n_digit      : 4   codebook_size: 256
+2026-07-31 21:33:14  INFO     Sent emb     : sentence-transformers/sentence-t5-base  dim=768  pca=256
+2026-07-31 21:33:14  INFO     OPQ disabled : False   force_regen: False
+2026-07-31 21:33:16  INFO     Device       : cpu
+2026-07-31 21:33:16  INFO     Cache dir    : data/AmazonReviews2014/Beauty
+2026-07-31 21:33:18  INFO     Downloading reviews_Beauty_5.json.gz  (44.8 MB)
+2026-07-31 21:42:14  INFO     Log file: artifacts_slpq/beauty/tokenize.log
+2026-07-31 21:42:14  INFO     ============================================================
+2026-07-31 21:42:14  INFO     ASTRA-GR SLPQ Tokenization
+2026-07-31 21:42:14  INFO     ============================================================
+2026-07-31 21:42:14  INFO     Category     : Beauty
+2026-07-31 21:42:14  INFO     Output dir   : artifacts_slpq/beauty
+2026-07-31 21:42:14  INFO     n_digit      : 4   codebook_size: 256
+2026-07-31 21:42:14  INFO     Sent emb     : sentence-transformers/sentence-t5-base  dim=768  pca=256
+2026-07-31 21:42:14  INFO     Tokenizer    : SLPQ
+2026-07-31 21:42:14  INFO     Force regen  : False
+2026-07-31 21:42:15  INFO     Device       : cpu
+2026-07-31 21:42:15  INFO     Cache dir    : data/AmazonReviews2014/Beauty
+2026-07-31 21:42:17  INFO     reviews_Beauty_5.json.gz partial (7.3 / 44.8 MB) — resuming
+2026-07-31 21:42:18  INFO     Resuming reviews_Beauty_5.json.gz from 7.3 MB  (attempt 1/5)
+2026-07-31 21:53:10  INFO     Download complete: data/AmazonReviews2014/Beauty/raw/reviews_Beauty_5.json.gz  (44.8 MB)
+2026-07-31 21:53:13  INFO     Downloading meta_Beauty.json.gz  (99.2 MB)

@@ -1,0 +1,54 @@
+# ============================================================
+# Reference configuration for the Beauty category (SCOPE-GR)
+# ============================================================
+# Pass these as CLI flags to the three scripts.
+
+# ---- tokenize_slpq.py ----
+category: Beauty
+n_digit: 4
+codebook_size: 256
+sent_emb_model: sentence-transformers/sentence-t5-base
+sent_emb_dim: 768
+sent_emb_pca: 256
+sent_emb_batch_size: 256
+normalize_after_pca: true
+disable_opq: false
+force_regenerate_opq: false
+
+# ---- train_scope_gr.py ----
+train_sliding: true
+min_hist_len: 2
+max_history_len: 50
+encoder_n_layer: 1
+decoder_n_layer: 4
+n_head: 4
+n_embd: 256
+n_inner: 1024
+share_decoder_output_embedding: true
+train_batch_size: 1024
+eval_batch_size: 32
+lr: 0.01
+weight_decay: 0.0
+max_epochs: 100
+eval_start_epoch: 20
+patience: 10
+label_smoothing: 0.2
+dropout: 0.1
+grad_clip: 5.0
+
+# OCN (Ordered Confidence-guided Noising)
+masking_strategy: guided
+guided_refresh_each_step: false
+guided_select: least
+guided_conf_metric: msp
+
+# Beam search (CPD)
+beam_act: 32
+beam_max: 32
+top_k_final: 10
+topk: [5, 10]
+
+# ---- infer.py ----
+# beam_size: 128     (larger than training beam for final eval)
+# mode: confidence
+# split: test
